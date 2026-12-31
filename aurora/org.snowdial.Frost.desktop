@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=org.snowdial.Frost
+Exec=/usr/bin/org.snowdial.Frost
+Name=Frost
+
+[X-Application]
+Permissions=Audio;Music
+OrganizationName=org.snowdial
+ApplicationName=Frost
+ExecDBus=/usr/bin/org.snowdial.Frost

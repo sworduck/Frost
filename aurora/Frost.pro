@@ -1,0 +1,12 @@
+TARGET = org.snowdial.Frost
+QT += quick multimedia concurrent
+CONFIG += auroraapp auroraapp_no_deploy_qml c++14
+SOURCES += main.cpp
+INCLUDEPATH += $$PWD/$$FROST_ARCH
+LIBS += -L$$PWD/$$FROST_ARCH -lfrost
+native.files = $$PWD/$$FROST_ARCH/libfrost.so
+native.path = /usr/share/$$TARGET/lib
+data.files = $$PWD/assets
+data.path = /usr/share/$$TARGET
+INSTALLS += native data
+AURORAAPP_ICONS = 86x86 108x108 128x128 172x172

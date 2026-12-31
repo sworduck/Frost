@@ -1,0 +1,14 @@
+**/build/
+.gradle/
+.kotlin/
+.idea/
+local.properties
+*.jks
+*.p12
+*.apk
+*.rpm
+*.zip
+*.log
+*.idsig
+__pycache__/
+dist/

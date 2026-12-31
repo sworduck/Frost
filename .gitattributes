@@ -1,0 +1,6 @@
+gradlew text eol=lf
+*.spec text eol=lf
+*.desktop text eol=lf
+*.png binary
+*.ogg binary
+*.jar binary
