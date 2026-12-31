@@ -32,6 +32,7 @@ $packages=@($apk,"dist/org.snowdial.Frost-$version-1.aarch64.rpm","dist/org.snow
 foreach ($file in $packages) {
     Copy-Item $file $folder -Force
 }
-$packages | ForEach-Object { "$((Get-FileHash $_).Hash.ToLowerInvariant())  $(Split-Path $_ -Leaf)" } |
-    Set-Content "$folder/SHA256SUMS.txt" -Encoding ascii
+$lines=$packages | ForEach-Object { "$((Get-FileHash $_).Hash.ToLowerInvariant())  $(Split-Path $_ -Leaf)" }
+($lines -join "`n") + "`n" | Set-Content "$folder/SHA256SUMS.txt" -Encoding ascii -NoNewline
+docker run --rm -v "${PWD}/${folder}:/out:ro" -w /out aurora-build-tools:5.2.1.200 sha256sum -c SHA256SUMS.txt
 Write-Host "Release prepared in $folder"
