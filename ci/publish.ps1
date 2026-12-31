@@ -26,3 +26,4 @@ $files=@("dist/$tag/Frost-$version.apk","dist/$tag/org.snowdial.Frost-$version-1
 $argsList=@('release','create',$tag,'--target',$head,'--title',"Frost $version",'--notes-file','store/ru/changes.txt')
 if(!$Publish) { $argsList+='--draft' }
 & $gh @argsList @files
+if ($Publish) { & ./ci/sync-release.ps1 }

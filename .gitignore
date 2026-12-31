@@ -12,3 +12,5 @@ local.properties
 *.idsig
 __pycache__/
 dist/
+!release/*.apk
+!release/*.rpm

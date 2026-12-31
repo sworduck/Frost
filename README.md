@@ -1,6 +1,6 @@
 # Плеер Фрост
 
-[![Frost CI](https://github.com/sworduck/Frost/actions/workflows/android.yml/badge.svg)](https://github.com/sworduck/Frost/actions/workflows/android.yml) · [Скачать сборки](https://github.com/sworduck/Frost/releases/latest) · [Сборка и выпуск](ci/README.md)
+[![Frost CI](https://github.com/sworduck/Frost/actions/workflows/android.yml/badge.svg)](https://github.com/sworduck/Frost/actions/workflows/android.yml) · [Установочные файлы](release/) · [GitHub Releases](https://github.com/sworduck/Frost/releases/latest) · [Сборка и выпуск](ci/README.md)
 
 Карманный музыкальный плеер для Android и ОС Аврора. Три короткие зимние композиции играют без подключения к сети.
 
